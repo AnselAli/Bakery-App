@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bakery-cream: #fdf8f3;
+  --color-bakery-cream-dark: #f5ede4;
+  --color-bakery-brown: #8b4513;
+  --color-bakery-brown-light: #a0522d;
+  --color-bakery-brown-dark: #5d3a1a;
+  --color-bakery-gold: #d4a574;
+  --color-bakery-gold-light: #e6c9a8;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bakery-cream);
+    color: #111827;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 4px 20px -2px rgba(139, 69, 19, 0.1);
+  }
+}
